@@ -1,0 +1,17 @@
+python empirical_figures.py
+ABAB alone unstable 15 0.51 0.65
+AABB alone unstable 27 0.17 0.43
+beta 0.0 PC1 0 random mean 0.0
+beta 0.5 PC1 16 random mean 0.0
+beta 0.8 PC1 40 random mean 3.29
+beta 0.9 PC1 42 random mean 14.43
+beta 0.95 PC1 42 random mean 23.78
+beta 0.99 PC1 43 random mean 38.69
+peak medians [3.53875303 1.41395759] paired reductions 20
+pdflatex: major issue: User/administrator updates are out-of-sync.
+0.01 ABAB flags 1 last step peak, accuracy 3.0001363864787383 95.53191489361703
+0.01 AABB flags 23 last step peak, accuracy 9.455281706722406 81.63120567375887
+0.03 ABAB flags 7 last step peak, accuracy 3.550566347941424 95.10638297872342
+0.03 AABB flags 45 last step peak, accuracy 95.49845722226272 53.664302600472816
+network changes [0.         0.38465907 0.12388051 0.27871409 0.33834475] scalar changes [0.         0.64334927 1.58347422 3.11715053 5.83792956]
+exit 0

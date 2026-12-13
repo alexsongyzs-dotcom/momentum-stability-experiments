@@ -1,0 +1,17 @@
+python restart_experiment.py
+0.3 Fixed median peak 1.01, >2 0, median final 56.4, hits 19, hit median 2.0, resets 0
+0.3 Shuffle median peak 8.34, >2 16, median final 81.9, hits 18, hit median 2.0, resets 0
+0.3 Periodic median peak 1, >2 0, median final 56.5, hits 18, hit median 2.0, resets 20
+0.3 Product median peak 1, >2 0, median final 56.5, hits 18, hit median 2.0, resets 20
+0.3 GD median peak 1, >2 0, median final 56.4, hits 18, hit median 2.0, resets 0
+0.5 Fixed median peak 3.54, >2 20, median final 56.4, hits 19, hit median 8.0, resets 0
+0.5 Shuffle median peak 4.8e+16, >2 20, median final 1.65e+18, hits 7, hit median 257.0, resets 0
+0.5 Periodic median peak 1.41, >2 0, median final 56.5, hits 18, hit median 5.0, resets 20
+0.5 Product median peak 1.41, >2 0, median final 56.5, hits 18, hit median 5.0, resets 20
+0.5 GD median peak 1, >2 0, median final 56.4, hits 18, hit median 3.0, resets 0
+0.7 Fixed median peak 5.85e+54, >2 20, median final 4.51e+56, hits 0, hit median 257.0, resets 0
+0.7 Shuffle median peak 1.81e+34, >2 20, median final 1.26e+36, hits 7, hit median 257.0, resets 0
+0.7 Periodic median peak 1.94e+34, >2 20, median final 1.5e+36, hits 0, hit median 257.0, resets 20
+0.7 Product median peak 1.94e+34, >2 20, median final 1.5e+36, hits 0, hit median 257.0, resets 20
+0.7 GD median peak 1.59e+07, >2 20, median final 1.27e+09, hits 8, hit median 257.0, resets 0
+exit 0

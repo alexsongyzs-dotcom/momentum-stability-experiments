@@ -1,0 +1,2 @@
+python checkpoint.py --ridge .03
+440 output rows verified by checkpoint_summary.py

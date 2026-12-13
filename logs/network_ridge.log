@@ -1,0 +1,2 @@
+python network.py --ridge .03
+exit 0
